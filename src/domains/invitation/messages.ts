@@ -150,8 +150,6 @@ export const invitationMessages = {
       champagne: 'Champagne',
       darkGreen: 'Verde oscuro',
       emeraldGreen: 'Verde esmeralda',
-      dustyRose: 'Rosa empolvado',
-      oldRose: 'Palo de rosa',
       lightGray: 'Gris claro',
       beige: 'Beige',
       darkGray: 'Gris oscuro',

@@ -13,14 +13,7 @@ const AVOIDED_COLOR_GROUPS: ReadonlyArray<{
 }> = [
   {
     group: 'women',
-    colors: [
-      'white',
-      'champagne',
-      'darkGreen',
-      'emeraldGreen',
-      'dustyRose',
-      'oldRose'
-    ]
+    colors: ['white', 'champagne', 'darkGreen', 'emeraldGreen']
   },
   {
     group: 'men',
@@ -33,8 +26,6 @@ const AVOIDED_SWATCH_CLASSES: Record<AvoidedColor, string> = {
   champagne: 'dress-code__avoided-swatch--champagne',
   darkGreen: 'dress-code__avoided-swatch--dark-green',
   emeraldGreen: 'dress-code__avoided-swatch--emerald-green',
-  dustyRose: 'dress-code__avoided-swatch--dusty-rose',
-  oldRose: 'dress-code__avoided-swatch--old-rose',
   lightGray: 'dress-code__avoided-swatch--light-gray',
   beige: 'dress-code__avoided-swatch--beige',
   darkGray: 'dress-code__avoided-swatch--dark-gray',
