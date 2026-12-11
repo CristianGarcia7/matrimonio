@@ -7,10 +7,10 @@ Elegant, mobile-first wedding invitation landing page with a countdown, event de
 - Couple: Jose Ignacio Garcia Rincon & Patricia Yaima Rodriguez
 - Display names: "Ignacio Garcia & Patricia Yaima" (cover, hero, title, calendar, closing); monogram "I & P"; the full legal names line under the hero stays "Jose Ignacio Garcia Rincon · Patricia Yaima Rodriguez"
 - Date: Saturday, January 9, 2027 (America/Bogota, UTC-05:00)
-- Ceremony (mass): shown as 5:30 PM (real mass is 6:00 PM — intentionally earlier on the invitation). Parroquia Juan Pablo II, Barrio Margaritas — https://maps.app.goo.gl/nFMDQc8142s7JkrD8
+- Ceremony (mass): shown as 3:30 PM (real mass is 4:00 PM — intentionally earlier on the invitation). Parroquia Virgen de la Salud, Barrio Bosa Nova — https://maps.google.com/?cid=9402512454167886930 (changed 2026-12-11; was Parroquia Juan Pablo II at 5:30 PM)
 - Reception: 7:00 PM. Eventos y Recepciones Yesica Jiménez, 2nd-floor hall (the building has two halls) — https://maps.app.goo.gl/rrQuSvWAFN9HqPtB6 (moved from Eventos Adonais on 2026-11-01)
 - Blessing: groom's parents Jose Agustin Garcia & Quintina Rincon; bride's parents Vicente Yaima & Blanca Alcira Rodriguez
-- Countdown target: 2027-01-09T17:30:00-05:00
+- Countdown target: 2027-01-09T15:30:00-05:00
 
 ## Constraints
 - Template rules in `.claude/knowledge/critical-constraints.md` and `.claude/rules/*.md` (DDD domains, atomic design, BEM + @apply, RHF + Zod, English identifiers).

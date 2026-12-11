@@ -88,9 +88,9 @@ export const invitationMessages = {
       'Agregar la boda a Google Calendar (se abre en una nueva pestaña)',
     ceremony: {
       title: 'Ceremonia religiosa',
-      venue: 'Parroquia Juan Pablo II',
-      place: 'Barrio Margaritas',
-      time: '5:30 p. m.'
+      venue: 'Parroquia Virgen de la Salud',
+      place: 'Barrio Bosa Nova',
+      time: '3:30 p. m.'
     },
     reception: {
       title: 'Recepción',
@@ -159,8 +159,8 @@ export const invitationMessages = {
   calendar: {
     eventTitle: 'Boda de Ignacio Garcia & Patricia Yaima',
     details:
-      'Ceremonia religiosa a las 5:30 p. m. en la Parroquia Juan Pablo II (Barrio Margaritas). Recepción a las 7:00 p. m. en Eventos y Recepciones Yesica Jiménez, salón del piso 2.',
-    location: 'Parroquia Juan Pablo II, Barrio Margaritas'
+      'Ceremonia religiosa a las 3:30 p. m. en la Parroquia Virgen de la Salud (Barrio Bosa Nova). Recepción a las 7:00 p. m. en Eventos y Recepciones Yesica Jiménez, salón del piso 2.',
+    location: 'Parroquia Virgen de la Salud, Barrio Bosa Nova, Bogotá'
   },
   blessing: {
     title: 'Con la bendición de Dios y nuestros padres',
