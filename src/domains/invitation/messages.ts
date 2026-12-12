@@ -96,7 +96,7 @@ export const invitationMessages = {
       title: 'Recepción',
       venue: 'Eventos y Recepciones Yesica Jiménez',
       place: 'Salón del piso 2',
-      time: '7:00 p. m.'
+      time: '6:00 p. m.'
     }
   },
   gallery: {
@@ -159,7 +159,7 @@ export const invitationMessages = {
   calendar: {
     eventTitle: 'Boda de Ignacio Garcia & Patricia Yaima',
     details:
-      'Ceremonia religiosa a las 3:30 p. m. en la Parroquia Virgen de la Salud (Barrio Bosa Nova). Recepción a las 7:00 p. m. en Eventos y Recepciones Yesica Jiménez, salón del piso 2.',
+      'Ceremonia religiosa a las 3:30 p. m. en la Parroquia Virgen de la Salud (Barrio Bosa Nova). Recepción a las 6:00 p. m. en Eventos y Recepciones Yesica Jiménez, salón del piso 2.',
     location: 'Parroquia Virgen de la Salud, Barrio Bosa Nova, Bogotá'
   },
   blessing: {
